@@ -6,6 +6,7 @@ public class Pracownik {
     private String nazwisko;
     private double stawkaBazowa;
 
+
     public Pracownik(String idPracownika, String imie, String nazwisko, double stawkaBazowa) {
         this.idPracownika = idPracownika;
         this.imie = imie;
