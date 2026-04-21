@@ -20,7 +20,6 @@ public class Pracownik {
     public String getNazwisko() {
         return nazwisko;
     }
-
     public double getStawkaBazowa() {
         return stawkaBazowa;
     }
